@@ -1,0 +1,25 @@
+name: scperturbtrust
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pyyaml
+  - openpyxl
+  - anndata
+  - scanpy
+  - statsmodels
+  - xgboost
+  - shap
+  - pip:
+      - upsetplot
+      - cell-gears
+      - scgpt
+      - -e .

@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scperturbtrust"
+version = "0.1.0"
+description = "Query-level reliability analysis for single-cell perturbation prediction models."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anndata",
+    "matplotlib",
+    "numpy",
+    "openpyxl",
+    "pandas",
+    "pyyaml",
+    "scikit-learn",
+    "scipy",
+    "seaborn",
+    "shap",
+    "statsmodels",
+    "xgboost",
+]
+
+[project.optional-dependencies]
+scgpt = [
+    "scanpy",
+    "torch",
+    "scgpt",
+    "cell-gears",
+]
+figures = [
+    "matplotlib-venn",
+    "upsetplot",
+]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

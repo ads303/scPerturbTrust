@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local configuration
+configs/local*.yaml
+.env
+
+# Data and generated outputs
+data/
+datasets/
+external/
+models/
+checkpoints/
+results/
+outputs/
+figures/
+logs/
+
+# Large scientific files
+*.h5ad
+*.h5
+*.loom
+*.mtx
+*.pkl
+*.pickle
+*.joblib
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.gz
+*.gz
+
+# Rendered manuscript outputs are regenerated from scripts.
+*.pdf
+*.png
+*.svg
+*.tiff
+*.tif
+
+# Keep documentation assets if explicitly added later.
+!docs/**/*.png
+!docs/**/*.svg
+!docs/**/*.pdf

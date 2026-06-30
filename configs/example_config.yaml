@@ -1,0 +1,49 @@
+# Copy this file to configs/local.yaml and edit paths for your machine.
+
+project:
+  output_dir: outputs
+  figure_dir: outputs/figures
+  table_dir: outputs/tables
+
+inputs:
+  # Primary Norman scGPT outputs
+  perturbation_features: data/perturbations+features_scgpt.csv
+  perturbation_metrics: data/perturbations+metrics_scgpt.csv
+  perturbation_features_metrics: data/perturbations+features+metrics_scgpt.csv
+
+  # Gene annotation and network resources
+  go_c_annotations: data/gene_ontology_C.csv
+  all_human_binary_feature_matrix: data/all_human_genes_binary_feature_matrix.csv
+  all_human_binary_feature_distribution: data/all_human_genes_binary_feature_distribution.csv
+  collectri_human: data/collectri_human_academic.csv
+  string_links_gz: data/9606.protein.links.detailed.v12.0.txt.gz
+  string_aliases_gz: data/9606.protein.aliases.v12.0.txt.gz
+
+  # GEARS/scGPT data and checkpoints
+  gears_norman_h5ad: data/gears/norman/perturb_processed.h5ad
+  scgpt_checkpoint_dir: models/scgpt_norman
+
+  # Jurkat C2S validation inputs
+  jurkat_results: data/jurkat/results_PearsonR_allAvailFeatures_62genes_pointEst_top200.csv
+  jurkat_features: data/jurkat/jurkat_query_features.csv
+
+  # Systema validation inputs
+  systema_root: data/systema
+  systema_results_dir: data/systema/results
+  systema_data_dir: data/systema/data
+
+analysis:
+  random_state: 42
+  n_cv_folds: 5
+  top_de_genes: 20
+  string_confidence_threshold: 0.9
+  control_tokens:
+    - ctrl
+    - control
+
+plotting:
+  dpi: 300
+  font_family: DejaVu Sans
+  formats:
+    - pdf
+    - png
